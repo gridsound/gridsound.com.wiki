@@ -1,3 +1,8 @@
-0.1.0 - 2025-09-19 (current version)
+This is changelog related to the website gridsound.com **not** the DAW, the changelog regarding the digital audio workstation is [here](https://github.com/gridsound/daw/wiki/changelog).
 
-☁️🥚 Cloud: Each composition can be generated and now uploaded (in Opus format) to your public profile.
+#### 2.0.0 - 2025-09-19 (current version)
+* 🎵 Compositions: Each composition can be rendered and uploaded (in [Opus format](https://en.wikipedia.org/wiki/Opus_(audio_format))) to your public profile. Before that it was possible to listen our compositions by replaying them with the web audio engine, it was not optimal because it's very CPU greedy depending of the device etc.
+
+#### 1.0.0 - 2024-11-09
+* 🎵 Compositions: Each "opensource" composition can be open by other users in the DAW (only the original author can save/update it).
+* 👤 Profile: Each user has now a bin section collecting your deleted compositions (you can restore them too).
