@@ -18,4 +18,8 @@ This is changelog related to the website gridsound.com (the profile page, etc.),
 
 #### 2024-11-09
 * 🌐 Each "opensource" composition can be open by other users in the DAW (only the author can save/update it).
-* 🗑️ Each user has now a bin section collecting the deleted compositions (this is reserved to the premium users 😎).
+* 🔒 A composition can be "opensource", "public" or "private" (public" and "private" are reserved to premium users 😎).
+  * opensource: everyone can listen, open it in the DAW and fork it.
+  * public: everyone can listen it.
+  * private: only you can listen, see and edit it.
+* 🗑️ Each user has now a bin section collecting the deleted compositions (this is reserved to premium users 😎).
