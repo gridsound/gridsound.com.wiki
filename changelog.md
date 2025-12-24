@@ -1,6 +1,6 @@
 This is changelog related to the website gridsound.com (the profile page, etc.), if you want to read the changelog regarding the digital audio workstation (DAW) it's [here](https://github.com/gridsound/daw/wiki/changelog).
 
-#### 2025-12-23 (current version)
+#### 2025-12-23 🔵
 * 💖 On the user page we can see the like list (the likes are public).
 
 #### 2025-12-10
