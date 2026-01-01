@@ -5,7 +5,7 @@ This is changelog related to the website gridsound.com (the profile page, etc.),
 * 🎨 Stick the playing composition always on screen.
 
 #### 2025-12-23
-* 💖 On the user page we can see the like list (the likes are public).
+* 💖 On the user page we can see the like list (likes are public).
 
 #### 2025-12-10
 * 💖 On the composition page we can see the people who has liked it.
