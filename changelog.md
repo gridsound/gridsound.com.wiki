@@ -1,6 +1,9 @@
 This is changelog related to the website gridsound.com (the profile page, etc.), if you want to read the changelog regarding the digital audio workstation (DAW) it's [here](https://github.com/gridsound/daw/wiki/changelog).
 
-#### 2026-01-01 🔵
+#### 2026-05-03 🔵
+* 🔍 We can now see the composition's fork origin.
+
+#### 2026-01-01
 * 🎨 Review the design and stick the header and profile section on the screen.
 * 🎨 Stick the playing composition always on screen.
 
