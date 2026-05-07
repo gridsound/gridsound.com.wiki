@@ -1,6 +1,9 @@
 This is changelog related to the website gridsound.com (the profile page, etc.), if you want to read the changelog regarding the digital audio workstation (DAW) it's [here](https://github.com/gridsound/daw/wiki/changelog).
 
-#### 2026-05-03 🔵
+#### 2026-05-08 🔵
+* ✒️ Time to be a writer and edit your bio, each user can now write a bio.
+
+#### 2026-05-03
 * 🔍 We can now see the composition's fork origin.
 
 #### 2026-01-01
