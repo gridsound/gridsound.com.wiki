@@ -2,6 +2,7 @@ This is changelog related to the website gridsound.com (the profile page, etc.),
 
 #### 2026-05-20 🔵
 * 🎵 Compositions are rendered in MP3 (no more Opus) to avoid some issue in general (some old iphones?), also *lamejs* is so light and simple 💖.
+* 💻 Use the native Popover API to make the website lighter 😌
 
 #### 2026-05-08
 * ✒️ Time to be a writer and edit your bio, each user can now write their own bio.
