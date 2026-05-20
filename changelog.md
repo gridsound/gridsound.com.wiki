@@ -1,7 +1,7 @@
 This is changelog related to the website gridsound.com (the profile page, etc.), if you want to read the changelog regarding the digital audio workstation (DAW) it's [here](https://github.com/gridsound/daw/wiki/changelog).
 
 #### 2026-05-20 🔵
-* 🎵 Compositions have to be rendered in MP3 instead of Opus to avoid some issue in general (some old iphones?), also *lamejs* is so light and simple 💖.
+* 🎵 Compositions are rendered in MP3 (no more Opus) to avoid some issue in general (some old iphones?), also *lamejs* is so light and simple 💖.
 
 #### 2026-05-08
 * ✒️ Time to be a writer and edit your bio, each user can now write their own bio.
