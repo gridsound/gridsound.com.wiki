@@ -5,7 +5,7 @@ This is changelog related to the website gridsound.com (the profile page, etc.),
 * 🎵 Compositions can now be played in a little turntable, we can listen any rendered compositions at the speed we want or in reverse 💿🤩
 * 🌐 The site appears in French in France.
 
-#### 2026-05-20 🔵
+#### 2026-05-20
 * 🎵 Compositions are rendered in MP3 (no more Opus) to avoid some issue in general (some old iphones?), also *lamejs* is so light and simple 💖
 * 💻 Use the native Popover API to make the website lighter 😌
 
