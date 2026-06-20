@@ -1,5 +1,10 @@
 This is changelog related to the website gridsound.com (the profile page, etc.), if you want to read the changelog regarding the digital audio workstation (DAW) it's [here](https://github.com/gridsound/daw/wiki/changelog).
 
+#### 2026-06-20 🔵
+* 👥 Explore, a new page where we see the last activities of your followings or everyone on _GridSound_.
+* 🎵 Compositions can now be played in a little turntable, we can listen any rendered compositions at the speed we want or in reverse 💿🤩
+* 🌐 The site appears in French in France.
+
 #### 2026-05-20 🔵
 * 🎵 Compositions are rendered in MP3 (no more Opus) to avoid some issue in general (some old iphones?), also *lamejs* is so light and simple 💖
 * 💻 Use the native Popover API to make the website lighter 😌
@@ -32,7 +37,7 @@ This is changelog related to the website gridsound.com (the profile page, etc.),
 * 🎵 Each composition can be rendered and uploaded (in [Opus format](https://en.wikipedia.org/wiki/Opus_(audio_format))) to your public profile. Before that it was possible to listen our compositions by replaying them with the web audio engine, it was not optimal because it's very CPU greedy depending of the device etc.
 
 #### 2024-11-09
-* 🌐 Each "opensource" composition can be open by other users in the DAW (only the author can save/update it).
+* 🌱 Each "opensource" composition can be open by other users in the DAW (only the author can save/update it).
 * 🔒 A composition can now be __opensource__, __public__ or __private__ (__public__ and __private__ are reserved to premium users 😎).
   * __opensource__: everyone can listen, open it in the DAW and fork it.
   * __public__: everyone can listen it.
