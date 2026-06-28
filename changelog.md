@@ -1,6 +1,9 @@
 This is changelog related to the website gridsound.com (the profile page, etc.), if you want to read the changelog regarding the digital audio workstation (DAW) it's [here](https://github.com/gridsound/daw/wiki/changelog).
 
-#### 2026-06-20 🔵
+#### 2026-06-28 🔵
+* 🌐 The site is now crossOriginIsolated.
+
+#### 2026-06-20
 * 👥 Explore, a new page where we see the last activities of our followings or everyone on _GridSound_.
 * 🎵 Compositions can now be played in a little turntable, we can listen any rendered compositions at the speed we want or in reverse 💿🤩
 * 🌐 The site appears in French in France.
