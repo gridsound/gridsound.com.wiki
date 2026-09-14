@@ -1,6 +1,6 @@
-## Part I
+With our basic sample manager any user should be able to:
 
-A user should be able to:
+## Part I
 
 * [x] Read the global stockage and free space.
 * [x] Access to the `samplegroup` list.
@@ -19,8 +19,13 @@ A user should be able to:
 * [x] Delete a `sample` from a `samplegroup`.
 * [x] Download a `sample`.
 * [x] Rename a `sample`.
-* [ ] Convert a wav `sample` to mp3.
 * [ ] Rename by dblclicking on names.
 * [ ] Play/stop a `sample`.
 * [ ] Reorder the `sample`s.
 * [ ] Change a `sample` parent group.
+
+## Part II
+
+* [ ] Clone a `sample`.
+* [ ] Convert a wav `sample` to mp3.
+* [ ] Having a way to trim the start/end of a `sample`.
