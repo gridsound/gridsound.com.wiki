@@ -27,6 +27,7 @@ With our basic sample manager any user should be able to:
 * [ ] Reorder the `sample`s.
 * [ ] Change a `sample` parent group.
 * [ ] Change the volume output.
+* [ ] Scroll into view and see the `sample` flashing just after the upload.
 
 ## Part II
 
