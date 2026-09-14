@@ -1,26 +1,24 @@
 ## Part I
 
-* [x] Confirm before the deletion of a non-empty `samplegroup`
-* [x] Closing all the `samplegroup`s
-* [x] Expanding all the `samplegroup`s
-* [x] Resize a `samplegroup`
-* [x] Resize auto when doubleclick on the resize grip
-* [x] Draw the `sample`s' waveform
-* [x] Reorder the `samplegroup`s
-* [x] Display the size of each `samplegroup`
-* [x] Display the global stockage
-* [x] Rm a `sample` from a `samplegroup`
-* [x] Add a `sample` to a `samplegroup`
-* [x] Rename a `samplegroup`
-* [x] Delete a `samplegroup`
-* [x] Display the `samplegroup`s
-* [x] Create a `samplegroup`
-* [x] Download a `sample`
-* [x] Rename a `sample`
+A user should be able to:
 
-
----------------------
-
+* [x] Read the global stockage and free space.
+* [x] Access to the `samplegroup` list.
+* [x] Open/close a the `samplegroup`.
+* [x] Open/close all the `samplegroup`s at once.
+* [x] Create a new `samplegroup`.
+* [x] Rename a `samplegroup`.
+* [x] Delete an empty `samplegroup`.
+* [x] Delete a non-empty `samplegroup` after a confirmation.
+* [x] Resize the height of a `samplegroup`.
+* [x] Auto-resize a `samplegroup` by dblclicking the grip.
+* [x] Reorder a `samplegroup`s.
+* [x] Display the size of each `samplegroup` and how many sample in it.
+* [x] Have a waveform visual for every `sample`.
+* [x] Delete a `sample` from a `samplegroup`.
+* [x] Upload a `sample` to a `samplegroup`.
+* [x] Download a `sample`.
+* [x] Rename a `sample`.
 * [ ] Convertion wav `sample` to mp3
 * [ ] Rename by dblclick on name
 * [ ] Change a `sample` parent group
