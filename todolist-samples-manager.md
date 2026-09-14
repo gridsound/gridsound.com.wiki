@@ -26,6 +26,7 @@ With our basic sample manager any user should be able to:
 * [ ] Change the currentTime of a `sample`.
 * [ ] Reorder the `sample`s.
 * [ ] Change a `sample` parent group.
+* [ ] Change the volume output.
 
 ## Part II
 
