@@ -21,6 +21,7 @@ With our basic sample manager any user should be able to:
 * [x] Have a waveform visual for every `sample`.
 * [ ] Rename by dblclicking on names.
 * [ ] Play/stop a `sample`.
+* [ ] Play/stop the focused `sample` with the Space key.
 * [ ] Reorder the `sample`s.
 * [ ] Change a `sample` parent group.
 
