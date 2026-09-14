@@ -15,12 +15,12 @@ A user should be able to:
 * [x] Reorder a `samplegroup`s.
 * [x] Display the size of each `samplegroup` and how many sample in it.
 * [x] Have a waveform visual for every `sample`.
-* [x] Delete a `sample` from a `samplegroup`.
 * [x] Upload a `sample` to a `samplegroup`.
+* [x] Delete a `sample` from a `samplegroup`.
 * [x] Download a `sample`.
 * [x] Rename a `sample`.
-* [ ] Convertion wav `sample` to mp3
-* [ ] Rename by dblclick on name
-* [ ] Change a `sample` parent group
-* [ ] Play/stop a `sample`
-* [ ] Reorder the `sample`s
+* [ ] Convert a wav `sample` to mp3.
+* [ ] Rename by dblclicking on names.
+* [ ] Play/stop a `sample`.
+* [ ] Reorder the `sample`s.
+* [ ] Change a `sample` parent group.
