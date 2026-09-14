@@ -14,11 +14,11 @@ With our basic sample manager any user should be able to:
 * [x] Auto-resize a `samplegroup` by dblclicking the grip.
 * [x] Reorder a `samplegroup`s.
 * [x] Display the size of each `samplegroup` and how many sample in it.
-* [x] Have a waveform visual for every `sample`.
 * [x] Upload a `sample` to a `samplegroup`.
 * [x] Delete a `sample` from a `samplegroup`.
 * [x] Download a `sample`.
 * [x] Rename a `sample`.
+* [x] Have a waveform visual for every `sample`.
 * [ ] Rename by dblclicking on names.
 * [ ] Play/stop a `sample`.
 * [ ] Reorder the `sample`s.
