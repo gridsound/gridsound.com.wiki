@@ -27,6 +27,10 @@ With our basic sample manager any user should be able to:
 
 ## Part II
 
-* [ ] Clone a `sample`.
 * [ ] Convert a wav `sample` to mp3.
+* [ ] Clone a `sample`.
+* [ ] Clone a wav `sample` directly in mp3.
 * [ ] Having a way to trim the start/end of a `sample`.
+* [ ] Extract a selection into a new `sample`.
+* [ ] Access the `sample`s from the DAW.
+* [ ] See which `sample` is used in which compositions.
