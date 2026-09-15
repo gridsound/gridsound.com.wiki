@@ -14,7 +14,8 @@ With our basic sample manager any user should be able to:
 * [x] Resize the height of a `samplegroup`.
 * [x] Auto-resize a `samplegroup` by dblclicking the grip.
 * [x] Reorder a `samplegroup`s.
-* [x] Display the size of each `samplegroup` and how many sample in it.
+* [x] Read the size of each `samplegroup` and how many sample are in it.
+* [x] Read the format and size of each `sample`.
 * [x] Upload a `sample` to a `samplegroup`.
 * [x] Delete a `sample` from a `samplegroup`.
 * [x] Download a `sample`.
