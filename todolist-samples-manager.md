@@ -36,8 +36,10 @@ With our basic sample manager any user should be able to...
 
 * [ ] Access the `sample`s from the DAW.
 * [ ] See which `sample` is used in which compositions.
+* [ ] Confirm before deleting a used `sample`.
+* [ ] Upload auto the `sample`s used by a composition in their respective `samplegroup`.
 
-## Part III: Having more option to edit samples
+## Part III: Having more options to edit samples
 
 * [ ] Have all the options inside a dropdown menu.
 * [ ] Convert an existing wav `sample` into mp3.
