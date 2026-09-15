@@ -1,6 +1,6 @@
-With our basic sample manager any user should be able to:
+With our basic sample manager any user should be able to...
 
-## Part I
+## Part I: Having a persistant sample manager
 
 * [x] Read the global stockage and free space.
 * [ ] Wait the initial GET with a loader.
@@ -32,12 +32,15 @@ With our basic sample manager any user should be able to:
 * [ ] Change the volume output.
 * [ ] Scroll into view and see the `sample` flashing just after the upload.
 
-## Part II
+## Part II: Being connected to the DAW
 
 * [ ] Access the `sample`s from the DAW.
+* [ ] See which `sample` is used in which compositions.
+
+## Part III: Having more option to edit samples
+
 * [ ] Have all the options inside a dropdown menu.
 * [ ] Convert an existing wav `sample` into mp3.
 * [ ] Clone a `sample`.
 * [ ] Having a way to trim the start/end of a `sample`.
 * [ ] Extract a selection into a new `sample`.
-* [ ] See which `sample` is used in which compositions.
