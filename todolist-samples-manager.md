@@ -23,7 +23,7 @@ With our basic sample manager any user should be able to:
 * [x] Play/pause/stop a `sample` with buttons.
 * [ ] Play/pause the focused `sample` with the Space key.
 * [ ] Pause the playing `sample` with the Space key even without focus.
-* [ ] Change the currentTime of a `sample`.
+* [x] Change the currentTime of a `sample`.
 * [ ] Reorder the `sample`s.
 * [ ] Change a `sample` parent group.
 * [ ] Change the volume output.
