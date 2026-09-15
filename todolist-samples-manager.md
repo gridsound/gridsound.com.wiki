@@ -16,6 +16,7 @@ With our basic sample manager any user should be able to:
 * [x] Reorder a `samplegroup`s.
 * [x] Read the size of each `samplegroup` and how many sample are in it.
 * [x] Read the format and size of each `sample`.
+* [ ] Read the duration of each `sample`.
 * [x] Upload a `sample` to a `samplegroup`.
 * [x] Delete a `sample` from a `samplegroup`.
 * [x] Download a `sample`.
