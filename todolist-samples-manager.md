@@ -3,6 +3,7 @@ With our basic sample manager any user should be able to:
 ## Part I
 
 * [x] Read the global stockage and free space.
+* [ ] Wait with a loader.
 * [x] Access to the `samplegroup` list.
 * [x] Open/close a the `samplegroup`.
 * [x] Open/close all the `samplegroup`s at once.
