@@ -3,7 +3,7 @@ With our basic sample manager any user should be able to...
 ## Part I: Having a persistant sample manager
 
 * [x] Read the global stockage and free space.
-* [ ] Wait the initial GET with a loader.
+* [x] Wait the initial GET with a loader.
 * [x] Access to the `samplegroup` list.
 * [x] Open/close a the `samplegroup`.
 * [x] Open/close all the `samplegroup`s at once.
@@ -23,10 +23,10 @@ With our basic sample manager any user should be able to...
 * [x] Rename a `sample`.
 * [x] Have a waveform visual for every `sample`.
 * [ ] Rename by dblclicking on names.
-* [ ] Refresh all the data.
+* [x] Refresh all the data.
 * [x] Play/pause/stop a `sample` with buttons.
-* [ ] Play/pause the focused `sample` with the Space key.
-* [ ] Pause the playing `sample` with the Space key even without focus.
+* [x] Play/pause the focused `sample` with the Space key.
+* [x] Pause the playing `sample` with the Space key even without focus.
 * [x] Change the currentTime of a `sample`.
 * [ ] Reorder the `sample`s.
 * [ ] Change a `sample` parent group.
