@@ -22,7 +22,7 @@ With our basic sample manager any user should be able to...
 * [x] Download a `sample`.
 * [x] Rename a `sample`.
 * [x] Have a waveform visual for every `sample`.
-* [ ] Rename by dblclicking on names.
+* [x] Rename by dblclicking on names.
 * [x] Refresh all the data.
 * [x] Play/pause/stop a `sample` with buttons.
 * [x] Play/pause the focused `sample` with the Space key.
