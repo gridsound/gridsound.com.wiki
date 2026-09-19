@@ -31,10 +31,12 @@ With our basic sample manager any user should be able to...
 * [x] Reorder the `sample`s.
 * [x] Change a `sample` parent group.
 
-## Part II: A luxary sample manager
+## Part II: A luxary sample manager (optional)
 
 * [ ] Change the volume output.
 * [ ] Scroll into view and see the `sample` flashing just after the upload.
+* [ ] Upload multiple `sample`s to a `samplegroup` at the same time.
+* [ ] Drop `sample`s to a `samplegroup` from the outside.
 
 ## Part III: Being connected to the DAW
 
