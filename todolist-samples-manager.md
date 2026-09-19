@@ -11,8 +11,8 @@ With our basic sample manager any user should be able to...
 * [x] Rename a `samplegroup`.
 * [x] Delete an empty `samplegroup`.
 * [x] Delete a non-empty `samplegroup` after a confirmation.
-* [x] Resize the height of a `samplegroup`.
-* [x] Auto-resize a `samplegroup` by dblclicking the grip.
+* [x] ~Resize the height of a `samplegroup`.~
+* [x] ~Auto-resize a `samplegroup` by dblclicking the grip.~
 * [x] Reorder a `samplegroup`s.
 * [x] Read the size of each `samplegroup` and how many sample are in it.
 * [x] Read the format and size of each `sample`.
