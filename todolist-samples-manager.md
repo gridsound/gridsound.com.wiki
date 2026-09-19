@@ -30,17 +30,20 @@ With our basic sample manager any user should be able to...
 * [x] Change the currentTime of a `sample`.
 * [x] Reorder the `sample`s.
 * [x] Change a `sample` parent group.
+
+## Part II: A luxary sample manager
+
 * [ ] Change the volume output.
 * [ ] Scroll into view and see the `sample` flashing just after the upload.
 
-## Part II: Being connected to the DAW
+## Part III: Being connected to the DAW
 
 * [ ] Access the `sample`s from the DAW.
 * [ ] See which `sample` is used in which compositions.
 * [ ] Confirm before deleting a used `sample`.
 * [ ] Upload auto the `sample`s used by a composition in their respective `samplegroup`.
 
-## Part III: Having more options to edit samples
+## Part IV: Having more options to edit samples
 
 * [ ] Have all the options inside a dropdown menu.
 * [ ] Convert an existing wav `sample` into mp3.
