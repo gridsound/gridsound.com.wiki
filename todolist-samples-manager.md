@@ -28,8 +28,8 @@ With our basic sample manager any user should be able to...
 * [x] Play/pause the focused `sample` with the Space key.
 * [x] Pause the playing `sample` with the Space key even without focus.
 * [x] Change the currentTime of a `sample`.
-* [ ] Reorder the `sample`s.
-* [ ] Change a `sample` parent group.
+* [x] Reorder the `sample`s.
+* [x] Change a `sample` parent group.
 * [ ] Change the volume output.
 * [ ] Scroll into view and see the `sample` flashing just after the upload.
 
