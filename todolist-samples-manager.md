@@ -33,6 +33,8 @@ With our basic sample manager any user should be able to...
 
 ## Part II: A luxurious sample manager (optional)
 
+* [ ] Having a cute progressbar for the stockage display.
+* [ ] Having some explanations when we are not connected.
 * [ ] Change the volume output.
 * [ ] Scroll into view and see the `sample` flashing just after the upload.
 * [ ] Upload multiple `sample`s to a `samplegroup` at the same time.
