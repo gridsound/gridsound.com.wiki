@@ -30,7 +30,7 @@ With our basic sample manager any user should be able to...
 * [x] Change the currentTime of a `sample`.
 * [x] Reorder the `sample`s.
 * [x] Change a `sample` parent group.
-* [ ] Having a stockage limit.
+* [x] Having a stockage limit.
 
 ## Part II: A luxurious sample manager (optional)
 
