@@ -34,7 +34,8 @@ With our basic sample manager any user should be able to...
 ## Part II: Security
 
 * [x] Having a stockage limit.
-* [x] Not upload a same sample twice.
+* [x] Have an error if we upload a same sample twice.
+* [x] Upload a sample that match another user without copying it in the cloud.
 
 ## Part III: A luxurious sample manager (optional)
 
