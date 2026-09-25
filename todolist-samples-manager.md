@@ -33,7 +33,7 @@ With our sample manager any user should be able to...
 * [x] Have a stockage limit.
 * [x] Have an error if we upload a same sample twice.
 
-## Part II: Have a luxurious sample manager (optional)
+## Part II: Have nice finitions (optional)
 
 * [ ] Have a cute progressbar for the stockage display.
 * [ ] Have some explanations when we are not connected.
@@ -42,14 +42,14 @@ With our sample manager any user should be able to...
 * [ ] Upload multiple `sample`s to a `samplegroup` at the same time.
 * [ ] Drop `sample`s to a `samplegroup` from outside.
 
-## Part III: Connect the samples-manager to the DAW
+## Part III: Connect it to the DAW
 
 * [ ] Access the `sample`s from the DAW.
 * [ ] See which `sample` is used in which compositions.
 * [ ] Confirm before deleting a used `sample`.
 * [ ] Upload auto the `sample`s used by a composition in their respective `samplegroup`.
 
-## Part IV: Have more options to edit samples
+## Part IV: Edit samples
 
 * [ ] Have all the options inside a dropdown menu.
 * [ ] Convert an existing wav `sample` into mp3.
