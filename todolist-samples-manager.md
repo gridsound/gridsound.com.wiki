@@ -1,6 +1,6 @@
 With our sample manager any user should be able to...
 
-## Part I: Having a persistant sample manager
+## Part I: Have a persistant sample manager
 
 * [x] Read the global stockage and free space.
 * [x] Wait the initial GET with a loader.
@@ -30,26 +30,26 @@ With our sample manager any user should be able to...
 * [x] Change the currentTime of a `sample`.
 * [x] Reorder the `sample`s.
 * [x] Change a `sample` parent group.
-* [x] Having a stockage limit.
+* [x] Have a stockage limit.
 * [x] Have an error if we upload a same sample twice.
 
-## Part II: A luxurious sample manager (optional)
+## Part II: Have a luxurious sample manager (optional)
 
-* [ ] Having a cute progressbar for the stockage display.
-* [ ] Having some explanations when we are not connected.
+* [ ] Have a cute progressbar for the stockage display.
+* [ ] Have some explanations when we are not connected.
 * [ ] Change the volume output.
 * [ ] Scroll into view and see the `sample` flashing just after the upload.
 * [ ] Upload multiple `sample`s to a `samplegroup` at the same time.
 * [ ] Drop `sample`s to a `samplegroup` from outside.
 
-## Part III: Being connected to the DAW
+## Part III: Connect the samples-manager to the DAW
 
 * [ ] Access the `sample`s from the DAW.
 * [ ] See which `sample` is used in which compositions.
 * [ ] Confirm before deleting a used `sample`.
 * [ ] Upload auto the `sample`s used by a composition in their respective `samplegroup`.
 
-## Part IV: Having more options to edit samples
+## Part IV: Have more options to edit samples
 
 * [ ] Have all the options inside a dropdown menu.
 * [ ] Convert an existing wav `sample` into mp3.
