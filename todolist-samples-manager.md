@@ -50,7 +50,7 @@ With our sample manager any user should be able to...
 
 ## Part IV: Edit samples
 
-* [ ] Convert an existing wav `sample` into mp3.
-* [ ] Clone a `sample`.
+* [ ] Convert an existing WAV `sample` into MP3.
+* [ ] Clone a WAV `sample` into MP3.
 * [ ] Having a way to trim the start/end of a `sample`.
 * [ ] Extract a selection into a new `sample`.
