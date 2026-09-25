@@ -30,9 +30,13 @@ With our basic sample manager any user should be able to...
 * [x] Change the currentTime of a `sample`.
 * [x] Reorder the `sample`s.
 * [x] Change a `sample` parent group.
-* [x] Having a stockage limit.
 
-## Part II: A luxurious sample manager (optional)
+## Part II: Security
+
+* [x] Having a stockage limit.
+* [x] Not upload a same sample twice.
+
+## Part III: A luxurious sample manager (optional)
 
 * [ ] Having a cute progressbar for the stockage display.
 * [ ] Having some explanations when we are not connected.
@@ -41,14 +45,14 @@ With our basic sample manager any user should be able to...
 * [ ] Upload multiple `sample`s to a `samplegroup` at the same time.
 * [ ] Drop `sample`s to a `samplegroup` from outside.
 
-## Part III: Being connected to the DAW
+## Part IV: Being connected to the DAW
 
 * [ ] Access the `sample`s from the DAW.
 * [ ] See which `sample` is used in which compositions.
 * [ ] Confirm before deleting a used `sample`.
 * [ ] Upload auto the `sample`s used by a composition in their respective `samplegroup`.
 
-## Part IV: Having more options to edit samples
+## Part V: Having more options to edit samples
 
 * [ ] Have all the options inside a dropdown menu.
 * [ ] Convert an existing wav `sample` into mp3.
