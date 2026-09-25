@@ -1,5 +1,7 @@
 This is changelog related to the website gridsound.com (the profile page, etc.), if you want to read the changelog regarding the digital audio workstation (DAW) it's [here](https://github.com/gridsound/daw/wiki/changelog).
 
+Since 2026-september we are working on this: https://github.com/gridsound/gridsound.com/wiki/todolist-samples-manager.
+
 #### 2026-06-28 🔵
 * 🌐 The site is now crossOriginIsolated.
 
