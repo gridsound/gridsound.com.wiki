@@ -33,6 +33,7 @@ With our sample manager any user should be able to...
 
 ## Part II: Have nice finitions (optional)
 
+* [x] Have all the options inside a dropdown menu.
 * [ ] Have a cute progressbar for the stockage display.
 * [ ] Have some explanations when we are not connected.
 * [ ] Change the volume output.
@@ -49,7 +50,6 @@ With our sample manager any user should be able to...
 
 ## Part IV: Edit samples
 
-* [ ] Have all the options inside a dropdown menu.
 * [ ] Convert an existing wav `sample` into mp3.
 * [ ] Clone a `sample`.
 * [ ] Having a way to trim the start/end of a `sample`.
