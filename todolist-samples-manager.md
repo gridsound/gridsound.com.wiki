@@ -35,7 +35,7 @@ With our sample manager any user should be able to...
 
 * [x] Having a stockage limit.
 * [x] Have an error if we upload a same sample twice.
-* [x] Upload a sample that match another user without copying it in the cloud.
+* [x] Upload a sample that match another user's one without double it.
 
 ## Part III: A luxurious sample manager (optional)
 
