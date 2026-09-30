@@ -34,6 +34,8 @@ With our sample manager any user should be able to...
 ## Part II: Have nice finitions (optional)
 
 * [x] Have all the options inside a dropdown menu.
+* [x] Convert an existing WAV `sample` into MP3.
+* [x] Clone a WAV `sample` into MP3.
 * [ ] Have a cute progressbar for the stockage display.
 * [ ] Have some explanations when we are not connected.
 * [ ] Change the volume output.
@@ -47,10 +49,3 @@ With our sample manager any user should be able to...
 * [ ] See which `sample` is used in which compositions.
 * [ ] Confirm before deleting a used `sample`.
 * [ ] Upload auto the `sample`s used by a composition in their respective `samplegroup`.
-
-## Part IV: Edit samples
-
-* [x] Convert an existing WAV `sample` into MP3.
-* [x] Clone a WAV `sample` into MP3.
-* [ ] Having a way to trim the start/end of a `sample`.
-* [ ] Extract a selection into a new `sample`.
