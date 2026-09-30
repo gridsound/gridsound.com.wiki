@@ -30,6 +30,7 @@ With our sample manager any user should be able to...
 * [x] Change a `sample` parent group.
 * [x] Have a stockage limit.
 * [x] Have an error if we upload a same sample twice.
+* [x] Upload mono sample.
 
 ## Part II: Have nice finitions (optional)
 
