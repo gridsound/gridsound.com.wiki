@@ -60,5 +60,6 @@ _With our sample manager any user should be able to..._
 * [x] Cut the selected audio away.
 * [x] Silent the selected audio.
 * [x] Reverse the selected audio.
-* [x] Extract a selection into a new `sample`.
+* [x] Save the `sample` changes in the its format.
+* [x] Extract the selected audio into a new `sample`.
 * [ ] Play in loop the selection.
