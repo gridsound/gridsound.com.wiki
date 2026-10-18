@@ -50,3 +50,15 @@ With our sample manager any user should be able to...
 * [ ] See which `sample` is used in which compositions.
 * [ ] Confirm before deleting a used `sample`.
 * [ ] Upload auto the `sample`s used by a composition in their respective `samplegroup`.
+
+## Part IV: The buffer editor
+
+* [x] Zoom in the buffer to see everything.
+* [x] Have a minimap showing the view.
+* [x] Resize the minimap's view to zoom.
+* [x] Have a fullscreen button.
+* [x] Cut the selected audio away.
+* [x] Silent the selected audio.
+* [x] Reverse the selected audio.
+* [x] Extract a selection into a new `sample`.
+* [ ] Play in loop the selection.
