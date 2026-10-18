@@ -51,7 +51,7 @@ With our sample manager any user should be able to...
 * [ ] Confirm before deleting a used `sample`.
 * [ ] Upload auto the `sample`s used by a composition in their respective `samplegroup`.
 
-## Part IV: The buffer editor
+## Part IV: Edit buffers
 
 * [x] Zoom in the buffer to see everything.
 * [x] Have a minimap showing the view.
