@@ -1,5 +1,7 @@
 With our sample editor any user should be able to...
 
+* [x] Zoom in the buffer to see everything.
+* [x] Have a minimap showing the view.
 * [x] Cut the selected audio away.
 * [x] Silent the selected audio.
 * [x] Reverse the selected audio.
