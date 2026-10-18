@@ -1,4 +1,4 @@
-With our sample manager any user should be able to...
+_With our sample manager any user should be able to..._
 
 ## Part I: Have a persistant sample manager
 
