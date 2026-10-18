@@ -32,7 +32,7 @@ With our sample manager any user should be able to...
 * [x] Have an error if we upload a same sample twice.
 * [x] Upload mono sample.
 
-## Part II: Have nice finitions (optional)
+## Part II: Have nice finitions
 
 * [x] Have all the options inside a dropdown menu.
 * [x] Convert an existing WAV `sample` into MP3.
