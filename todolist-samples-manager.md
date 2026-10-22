@@ -41,7 +41,7 @@ _With our sample manager any user should be able to..._
 * [ ] Have some explanations when we are not connected.
 * [ ] Change the volume output.
 * [ ] Scroll into view and see the `sample` flashing just after the upload.
-* [ ] Upload multiple `sample`s to a `samplegroup` at the same time.
+* [x] Upload multiple `sample`s to a `samplegroup` at the same time.
 * [ ] Drop `sample`s to a `samplegroup` from outside.
 
 ## Part III: Connect it to the DAW
