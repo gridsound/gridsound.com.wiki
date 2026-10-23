@@ -37,7 +37,7 @@ _With our sample manager any user should be able to..._
 * [x] Have all the options inside a dropdown menu.
 * [x] Convert an existing WAV `sample` into MP3.
 * [x] Clone a WAV `sample` into MP3.
-* [ ] Have a cute progressbar for the stockage display.
+* [x] Have a cute progressbar for the stockage display.
 * [ ] Have some explanations when we are not connected.
 * [ ] Change the volume output.
 * [ ] Scroll into view and see the `sample` flashing just after the upload.
