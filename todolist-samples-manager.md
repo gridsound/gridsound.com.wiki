@@ -62,4 +62,4 @@ _With our sample manager any user should be able to..._
 * [x] Reverse the selected audio.
 * [x] Save the `sample` changes in the its format.
 * [x] Extract the selected audio into a new `sample`.
-* [ ] Play in loop the selection.
+* [x] Play in loop the selection.
