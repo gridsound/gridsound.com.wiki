@@ -43,13 +43,15 @@ _With our sample manager any user should be able to..._
 * [ ] Scroll into view and see the `sample` flashing just after the upload.
 * [x] Upload multiple `sample`s to a `samplegroup` at the same time.
 * [ ] Drop `sample`s to a `samplegroup` from outside.
+* [ ] See which `sample` is used in which `composition`.
+* [ ] Confirm before deleting a used `sample`.
 
 ## Part III: Connect it to the DAW
 
-* [ ] Access the `sample`s from the DAW.
-* [ ] See which `sample` is used in which compositions.
-* [ ] Confirm before deleting a used `sample`.
-* [ ] Upload auto the `sample`s used by a composition in their respective `samplegroup`.
+* [ ] List the `sample`s in the DAW's "cloud" `library`.
+* [ ] Use a `sample` as a `pattern` in a composition, save it and retrieve it.
+* [ ] Replace a `pattern`'s buffer with any other `sample`.
+* [ ] After saving a `composition`, upload the `sample`s used into a `samplegroup`.
 
 ## Part IV: Edit buffers
 
