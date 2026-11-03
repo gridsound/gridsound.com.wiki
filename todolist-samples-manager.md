@@ -48,7 +48,7 @@ _With our sample manager any user should be able to..._
 
 ## Part III: Connect it to the DAW
 
-* [ ] List the `sample`s in the DAW's "cloud" `library`.
+* [x] List the `sample`s in the DAW's "cloud" `library`.
 * [ ] Use a `sample` as a `pattern` in a composition, save it and retrieve it.
 * [ ] Replace a `pattern`'s buffer with any other `sample`.
 * [ ] After saving a `composition`, upload the `sample`s used into a `samplegroup`.
