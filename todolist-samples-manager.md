@@ -29,7 +29,7 @@ _With our sample manager any user should be able to..._
 * [x] Reorder the `sample`s.
 * [x] Change a `sample` parent group.
 * [x] Have a stockage limit.
-* [x] Have an error if we upload a same sample twice.
+* [x] Have an error if after uploading a same sample twice.
 * [x] Upload mono sample.
 
 ## Part II: Have nice finitions
@@ -38,7 +38,7 @@ _With our sample manager any user should be able to..._
 * [x] Convert an existing WAV `sample` into MP3.
 * [x] Clone a WAV `sample` into MP3.
 * [x] Have a cute progressbar for the stockage display.
-* [ ] Have some explanations when we are not connected.
+* [ ] Have some explanations when not connected.
 * [ ] Change the volume output.
 * [ ] Scroll into view and see the `sample` flashing just after the upload.
 * [x] Upload multiple `sample`s to a `samplegroup` at the same time.
@@ -51,7 +51,7 @@ _With our sample manager any user should be able to..._
 * [x] List the `sample`s in the DAW's "cloud" `library`.
 * [x] Use a `sample` as a `pattern` in a composition, save it and retrieve it.
 * [ ] Replace a `pattern`'s buffer with any other `sample`.
-* [ ] See a warning message when we open a composition containing old style `pattern-buffer`.
+* [ ] See a warning message after opening a composition containing old style `pattern-buffer`.
 * [ ] After saving a `composition`, upload the `sample`s used into a `samplegroup`.
 
 ## Part IV: Edit buffers
